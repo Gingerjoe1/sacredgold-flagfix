@@ -1,0 +1,16 @@
+{
+  "name": "sacredgold-flagfix",
+  "version": "1.0.0",
+  "description": "Out-of-range flag/variable fix for Pokémon Sacred Gold v1.05 Complete (Drayano, HeartGold base): BPS patch, patch builder and save migrator.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build-patch": "node src/build-patch.ts",
+    "apply-patch": "node src/apply-patch.ts",
+    "migrate-save": "node src/migrate-save.ts"
+  }
+}

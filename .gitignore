@@ -1,0 +1,12 @@
+# Never commit ROMs, saves or savestates
+*.nds
+*.sav
+*.ml*
+*.dsv
+*.dst
+*.duc
+*.ips
+
+# Tool output
+out/
+node_modules/
